@@ -16,6 +16,13 @@ Cavite, Philippines
 
 ---
 
+<div align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Eorico/Eorico/main/assets/mascot-still.png">
+    <img alt="Pixel mascot of Eorico with a buzz cut, black glasses and a brown coat, running, waving, dancing, jumping and coding" src="https://raw.githubusercontent.com/Eorico/Eorico/main/assets/mascot.gif" width="600">
+  </picture>
+</div>
+
 ## About
 
 - **Focus:** backend engineering with FastAPI, ASP.NET Core, Django and Laravel
@@ -53,6 +60,7 @@ Cavite, Philippines
 ### 2024
 
 - **Gym Predator:** gym website with lessons, workout plans and memberships, extended in 2026. *Django, MongoDB, Tailwind CSS*
+- **[Py-Payt](https://github.com/Eorico/PyPayt):** retro pixel fighting game where solving math problems lands the hits, with solo and two-player modes, rebuilt in 2026. *Python, PyQt5*
 - **Chemistry Hub:** learning platform for chemistry students. *React, TypeScript, Tailwind CSS*
 - Started building full-stack web apps with React, Django, FastAPI and Laravel
 
