@@ -38,6 +38,13 @@ Cavite, Philippines
 | [**E-SURI API**](https://github.com/Eorico/E-SURI_SERVER) | Backend for a system that scans student answer sheets and produces the results workbook. Issues its own JWTs, hashes passwords with Argon2id and is organised with Domain-Driven Design. | Python, FastAPI, MongoDB |
 | [**CropCoop**](https://github.com/Eorico/CropCoop) | Backend for an educational farming and poultry simulation, built as a modular monolith with Clean Architecture and tests per layer. | C#, ASP.NET Core, MongoDB, xUnit |
 | [**COOPER QA**](https://github.com/Eorico/COOPER-QA---Universal-Backend-Testing-and-Quality-Assurance-Platform.) | Desktop app that analyses, tests and scores backend projects, then exports PDF, HTML or JSON reports. | Python, PyQt5, Docker |
+| **OsoClean Forms Builder** | Order forms, submissions dashboard and Google Drive filing for OsoClean PH. | React, TypeScript, Supabase |
+| [**CRX-Pulse**](https://github.com/Eorico/Crx-Pulse-App) | Thesis prototype that pairs a mobile app with an ESP32 device to monitor water quality. | Flutter, Supabase, Arduino C++ |
+| [**Safe Pasig**](https://github.com/Eorico/SafePasig_App) | Emergency response application. | React, Node.js, Express, MongoDB |
+| **Raionn Pest Solutions** | Treatment and inspection records system. | Python, PyQt5, ASP.NET Core, MySQL |
+| **Pampanga Farmer Registry** | Contributed the starting stage and foundation. | React, Laravel, PostgreSQL |
+| **MAMTTODA** | Contributed the starting stage and foundation. | React Native, FastAPI, MongoDB |
+| [**Gym Predator**](https://github.com/Eorico/Gym-Website) | Gym website with lessons, workout plans and memberships, extended in 2026. | Django, MongoDB, Tailwind CSS |
 
 ## Work by year
 
