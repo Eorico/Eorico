@@ -19,13 +19,13 @@ Cavite, Philippines
 <div align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Eorico/Eorico/main/assets/mascot-still.png">
-    <img alt="Pixel mascot of Eorico with a buzz cut, black glasses and a brown coat, running, waving, dancing, jumping and coding" src="https://raw.githubusercontent.com/Eorico/Eorico/main/assets/mascot.gif" width="600">
+    <img alt="Pixel mascot of Eorico with a buzz cut, black glasses and a brown coat, running, waving, dancing, jumping and coding in a room with a desk, a bookshelf and a night city outside the window" src="https://raw.githubusercontent.com/Eorico/Eorico/main/assets/mascot.gif" width="600">
   </picture>
 </div>
 
 ## About
 
-- **Focus:** backend engineering with FastAPI, ASP.NET Core, Django and Laravel
+- **Focus:** backend development with FastAPI, ASP.NET Core, Django and Laravel
 - **Also build:** web apps in React and TypeScript, and mobile apps in Flutter and React Native
 - **Experience:** IT Developer for OsoClean PH, working on its website and order automation
 - **Thesis:** leader, and technology and prototype lead, of CRX-Pulse, an IoT monitor for crayfish farming
