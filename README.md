@@ -1,107 +1,82 @@
 <div align="center">
 
-# 👋 Hey there, I’m **Eorico Gonzales**  
-### 💻 Software Developer | ML  
+# Eorico Gonzales
 
-🚀 Passionate about building **intelligent, user-centric digital experiences** using Python, modern frameworks, and scalable backend logic.  
-With **3 years of professional experience**, I transform creative ideas into smooth, responsive, and high-performing applications.  
+### Full Stack Developer | Backend Developer
 
----
+I build web, mobile and API-driven systems, from the database and server to the screens people use.
 
-## 🌐 Connect With Me
+[![Portfolio](https://img.shields.io/badge/Portfolio-eorico.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://eorico.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gonzales-eorico-aron-ej-m-gonzales-001033375/)
+[![Email](https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eoricogonzales@gmail.com)
 
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/Eorico)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/EoricoGonzales)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/ico_gonzales/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/EoricoAronEjMangampoGonzales)
-[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@Eori-Coding)
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@Eorico)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@EoricoGonzales)
-[![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/EoricoGonzales)
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:eoricogonzales@gmail.com)
-
----
+Cavite, Philippines
 
 </div>
 
-## 🧠 About Me
-
-I specialize in **Python programming**, **mobile app development**, **modern web design**, and **backend engineering**.  
-My mission is to craft software that combines logic, creativity, and reliability.
-
-✨ **3+ Years of Experience** in full-cycle development — from concept to deployment.  
-💡 Driven by innovation, performance, and user-centered design.  
-🧩 Dedicated to clean, efficient, and scalable code.
-
-> “Code is not just written — it’s crafted with logic, precision, and purpose.”
-
 ---
+
+## About
+
+- **Focus:** backend engineering with FastAPI, ASP.NET Core, Django and Laravel
+- **Also build:** web apps in React and TypeScript, and mobile apps in Flutter and React Native
+- **Experience:** IT Developer for OsoClean PH, working on its website and order automation
+- **Thesis:** leader, and technology and prototype lead, of CRX-Pulse, an IoT monitor for crayfish farming
+- **Studying:** Bachelor of Technical Vocational Teacher Education, Computer Programming, at TUP Cavite
+
+## Backend projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**E-SURI API**](https://github.com/Eorico/E-SURI_SERVER) | Backend for a system that scans student answer sheets and produces the results workbook. Issues its own JWTs, hashes passwords with Argon2id and is organised with Domain-Driven Design. | Python, FastAPI, MongoDB |
+| [**CropCoop**](https://github.com/Eorico/CropCoop) | Backend for an educational farming and poultry simulation, built as a modular monolith with Clean Architecture and tests per layer. | C#, ASP.NET Core, MongoDB, xUnit |
+| [**COOPER QA**](https://github.com/Eorico/COOPER-QA---Universal-Backend-Testing-and-Quality-Assurance-Platform.) | Desktop app that analyses, tests and scores backend projects, then exports PDF, HTML or JSON reports. | Python, PyQt5, Docker |
+
+## Work by year
+
+### 2026
+
+- **OsoClean Forms Builder:** order forms, submissions dashboard and Google Drive filing for OsoClean PH. *React, TypeScript, Supabase*
+- **CRX-Pulse:** thesis prototype that pairs a mobile app with an ESP32 device to monitor water quality. *Flutter, Supabase, Arduino C++*
+- **Safe Pasig:** emergency response application. *React, Node.js, Express, MongoDB*
+- **Raionn Pest Solutions:** treatment and inspection records system. *Python, PyQt5, ASP.NET Core, MySQL*
+- **Pampanga Farmer Registry:** contributed the starting stage and foundation. *React, Laravel, PostgreSQL*
+- **MAMTTODA:** contributed the starting stage and foundation. *React Native, FastAPI, MongoDB*
+
+### 2025
+
+- **E-Signie:** electronic signature platform. *React Native, Node.js, Firebase*
+- **Line-following robot:** final project in Device Programming. *C++, Arduino*
+- Moved into mobile development with React Native and Kotlin
+- Earned certifications in Python, JavaScript, C++, CS1 and data science with Python
+
+### 2024
+
+- **Gym Predator:** gym website with lessons, workout plans and memberships, extended in 2026. *Django, MongoDB, Tailwind CSS*
+- **Chemistry Hub:** learning platform for chemistry students. *React, TypeScript, Tailwind CSS*
+- Started building full-stack web apps with React, Django, FastAPI and Laravel
+
+See screenshots and case studies for these projects in [my portfolio](https://eorico.vercel.app/).
+
+## Tech stack
+
+| Area | Tools |
+| --- | --- |
+| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?logo=dotnet&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?logo=javascript&logoColor=F7DF1E) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white) |
+| **Mobile and devices** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white) ![DBeaver](https://img.shields.io/badge/DBeaver-382923?logo=dbeaver&logoColor=white) |
+
+## GitHub activity
 
 <div align="center">
 
-# 💻 Tech Stack
+<img alt="Calendar of Eorico's GitHub contributions over the past year" src="https://ghchart.rshah.org/216e39/Eorico" width="100%">
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Eorico&theme=github-dark-blue&hide_border=true">
+  <img alt="Eorico's total contributions and streaks" src="https://streak-stats.demolab.com/?user=Eorico&theme=default&hide_border=true">
+</picture>
 
 </div>
-
----
-
-## ⚙️ What I Do Best
-✅ **Python Automation & Problem Solving** – Clean logic and intuitive workflows  
-✅ **Mobile App Development** – Flutter / React Native for fluid experiences  
-✅ **Web Systems** – Django, FastAPI, Node.js for data-driven solutions  
-✅ **Backend Architecture** – REST APIs, authentication, and data management  
-✅ **UI/UX Collaboration** – Seamless design integration for user impact  
-
----
-
-<div align="center">
-
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=Eorico&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Eorico&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Eorico&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
----
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Eorico&theme=darkhub&no-frame=false&no-bg=true&margin-w=4)
-
----
-
-### ✍️ Dev Quote
-> “Every line of code is a step toward something extraordinary.”
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
----
-
-### 🔝 Top Contributed Repositories
-![](https://github-contributor-stats.vercel.app/api?username=Eorico&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=Eorico&icon=2&color=0)](https://visitcount.itsvg.in)
-
-</div>
-
-<!-- Proudly crafted by Eorico using GPRM ( https://gprm.itsvg.in ) -->
